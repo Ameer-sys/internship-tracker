@@ -1570,22 +1570,6 @@
    "added": ""
   },
   {
-   "id": "4049e36806",
-   "company": "Royal Bank of Canada",
-   "role": "2027 Summer Student Opportunities Technology & Operations - Software Developer, 8-12 Months",
-   "location": "5 Locations, TORONTO Ontario Canada",
-   "term": "Summer 2027 • 8 months listed",
-   "category": "Software Engineering",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627",
-   "notes": "",
-   "added": ""
-  },
-  {
    "id": "87bcf1095d",
    "company": "Royal Bank of Canada",
    "role": "Business Intelligence Developer/Engineer Intern - Cdo",
@@ -1855,22 +1839,6 @@
    "pay": "",
    "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5f1f25ee-709d-4ae0-ada4-d1f243bde89c?embed=true&locationId=6fdca225-8fb8-4be9-90df-0e1ab8999c56",
    "notes": "Dec 14: posting returns 'Job not found'; no SWE intern on Superhuman's Ashby board.",
-   "added": ""
-  },
-  {
-   "id": "2dc57ce780",
-   "company": "Synopsys",
-   "role": "AI Engineering Intern",
-   "location": "Mississauga, ON",
-   "term": "Summer 2027",
-   "category": "AI / ML / Data Science",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20043",
-   "notes": "Found Dec 18 on web internship lists (Simplify).",
    "added": ""
   },
   {
@@ -2831,22 +2799,6 @@
    "pay": "",
    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000194784-3",
    "notes": "",
-   "added": ""
-  },
-  {
-   "id": "3fb0283eb4",
-   "company": "Royal Bank of Canada",
-   "role": "2027 Summer Student Opportunities Technology & Operations - Technical Systems Analyst, 8-12 Months",
-   "location": "TORONTO, Ontario, Canada",
-   "term": "Summer 2027 • 8 months listed",
-   "category": "Business / Product / Other",
-   "fit": "Possible fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "2026-12-14",
-   "pay": "",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814",
-   "notes": "Reported application deadline 2026-12-14; verify live cutoff.",
    "added": ""
   },
   {
@@ -4290,6 +4242,38 @@
    "added": ""
   },
   {
+   "id": "4049e36806",
+   "company": "Royal Bank of Canada",
+   "role": "2027 Summer Student Opportunities Technology & Operations - Software Developer, 8-12 Months",
+   "location": "5 Locations, TORONTO Ontario Canada",
+   "term": "Summer 2027 • 8 months listed",
+   "category": "Software Engineering",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-17",
+   "deadline": "",
+   "pay": "",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627",
+   "notes": "",
+   "added": ""
+  },
+  {
+   "id": "3fb0283eb4",
+   "company": "Royal Bank of Canada",
+   "role": "2027 Summer Student Opportunities Technology & Operations - Technical Systems Analyst, 8-12 Months",
+   "location": "TORONTO, Ontario, Canada",
+   "term": "Summer 2027 • 8 months listed",
+   "category": "Business / Product / Other",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-17",
+   "deadline": "2026-12-14",
+   "pay": "",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814",
+   "notes": "Reported application deadline 2026-12-14; verify live cutoff.",
+   "added": ""
+  },
+  {
    "id": "e05e15fee5",
    "company": "Royal Bank of Canada",
    "role": "Creditor Insurance Product Analyst Intern",
@@ -4319,6 +4303,22 @@
    "pay": "",
    "url": "https://stripe.com/careers/listing/data-analyst-intern/8194287",
    "notes": "Found on Stripe's board (not on the radar list). CA$98,800/yr.",
+   "added": ""
+  },
+  {
+   "id": "2dc57ce780",
+   "company": "Synopsys",
+   "role": "AI Engineering Intern",
+   "location": "Mississauga, ON",
+   "term": "Summer 2027",
+   "category": "AI / ML / Data Science",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-17",
+   "deadline": "",
+   "pay": "",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20043",
+   "notes": "Found Dec 18 on web internship lists (Simplify).",
    "added": ""
   },
   {

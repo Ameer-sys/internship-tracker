@@ -1970,22 +1970,6 @@
    "added": ""
   },
   {
-   "id": "f1ee9a1d3e",
-   "company": "Uber",
-   "role": "Software Engineer Intern",
-   "location": "Toronto, ON",
-   "term": "Summer 2027",
-   "category": "Software Engineering",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178",
-   "notes": "Software dev role found on web internship lists Dec 15; account portal.",
-   "added": ""
-  },
-  {
    "id": "64a410d176",
    "company": "Wayve",
    "role": "Intern, Spatial AI",
@@ -4319,6 +4303,22 @@
    "pay": "",
    "url": "https://synopsys.avature.net/careers/JobDetail/20043",
    "notes": "Found Dec 18 on web internship lists (Simplify).",
+   "added": ""
+  },
+  {
+   "id": "f1ee9a1d3e",
+   "company": "Uber",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "term": "Summer 2027",
+   "category": "Software Engineering",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-18",
+   "deadline": "",
+   "pay": "",
+   "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178",
+   "notes": "Software dev role found on web internship lists Dec 15; account portal.",
    "added": ""
   },
   {

@@ -50,7 +50,7 @@ def main(src, dst):
             'deadline': deadline, 'pay': r.get('pay') or '',
             'url': r['url'], 'notes': notes, 'added': '',
         })
-    json.dump({'updated': '2026-12-14', 'listings': out}, open(dst, 'w'), indent=1, ensure_ascii=False)
+    json.dump({'updated': __import__('datetime').date.today().isoformat(), 'listings': out}, open(dst, 'w'), indent=1, ensure_ascii=False)
     print(len(out), 'listings written')
 
 if __name__ == '__main__':

@@ -73,7 +73,7 @@
    "term": "Summer 2027",
    "category": "AI / ML / Data Science",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
@@ -286,7 +286,7 @@
    "deadline": "",
    "pay": "",
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Embedded-Software-Engineer_R266615",
-   "notes": "Software dev role found on web internship lists Dec 15; account portal.",
+   "notes": "Software dev role found on web internship lists Dec 15; account portal. Term not stated.",
    "added": ""
   },
   {
@@ -302,7 +302,7 @@
    "deadline": "",
    "pay": "",
    "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Software-Engineer-Intern_J000704375",
-   "notes": "Software dev role found on web internship lists Dec 15; account portal.",
+   "notes": "Software dev role found on web internship lists Dec 15; account portal. Term not stated.",
    "added": ""
   },
   {
@@ -642,22 +642,6 @@
    "added": ""
   },
   {
-   "id": "6154a85993",
-   "company": "DataRobot",
-   "role": "Software Design Engineer Intern",
-   "location": "Remote, Canada",
-   "term": "Summer 2027",
-   "category": "Data / Analytics",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
-   "notes": "Software dev role found on web internship lists Dec 15; account portal.",
-   "added": ""
-  },
-  {
    "id": "3fd457caa4",
    "company": "Fleetway",
    "role": "Engineering Co-Op Student Summer 2027",
@@ -687,22 +671,6 @@
    "pay": "",
    "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1",
    "notes": "",
-   "added": ""
-  },
-  {
-   "id": "ff9fd49c8f",
-   "company": "Generac",
-   "role": "Software Engineer Co-op",
-   "location": "Toronto, ON",
-   "term": "Summer 2027",
-   "category": "Software Engineering",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063",
-   "notes": "Software dev role found on web internship lists Dec 15; account portal.",
    "added": ""
   },
   {
@@ -889,7 +857,7 @@
    "term": "Summer 2027",
    "category": "Software Engineering",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
@@ -1097,12 +1065,12 @@
    "term": "Summer 2027",
    "category": "AI / ML / Data Science",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
-   "notes": "Software dev role found on web internship lists Dec 15; account portal.",
+   "notes": "Software dev role found on web internship lists Dec 15; account portal. US (Santa Clara) only.",
    "added": ""
   },
   {
@@ -1150,7 +1118,7 @@
    "deadline": "",
    "pay": "",
    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093",
-   "notes": "Software dev role found on web internship lists Dec 15; account portal.",
+   "notes": "Software dev role found on web internship lists Dec 15; account portal. Term: 6-month co-op (full-time summer, part-time in school year).",
    "added": ""
   },
   {
@@ -1321,7 +1289,7 @@
    "term": "Summer 2027",
    "category": "Embedded / Hardware / Robotics",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
@@ -1566,7 +1534,7 @@
    "deadline": "",
    "pay": "",
    "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1",
-   "notes": "Software dev role found on web internship lists Dec 15; account portal.",
+   "notes": "Software dev role found on web internship lists Dec 15; account portal. Term not stated.",
    "added": ""
   },
   {
@@ -4450,6 +4418,22 @@
    "added": ""
   },
   {
+   "id": "6154a85993",
+   "company": "DataRobot",
+   "role": "Software Design Engineer Intern",
+   "location": "Remote, Canada",
+   "term": "Summer 2027",
+   "category": "Data / Analytics",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "",
+   "pay": "",
+   "url": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
+   "notes": "Software dev role found on web internship lists Dec 15; account portal. Posting removed (Dec 18 check).",
+   "added": ""
+  },
+  {
    "id": "3549568893",
    "company": "Electronic Arts",
    "role": "Gameplay Software Engineer Co-op (Summer 2027)",
@@ -4463,6 +4447,22 @@
    "pay": "",
    "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Co-op/216230",
    "notes": "Burnaby onsite Tue-Thu. Dec 14: EA page says no longer accepting applications.",
+   "added": ""
+  },
+  {
+   "id": "ff9fd49c8f",
+   "company": "Generac",
+   "role": "Software Engineer Co-op",
+   "location": "Toronto, ON",
+   "term": "Summer 2027",
+   "category": "Software Engineering",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "",
+   "pay": "",
+   "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063",
+   "notes": "Software dev role found on web internship lists Dec 15; account portal. Posting removed (Dec 18 check).",
    "added": ""
   },
   {

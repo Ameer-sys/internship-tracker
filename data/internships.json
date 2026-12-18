@@ -274,22 +274,6 @@
    "added": ""
   },
   {
-   "id": "8f49b38e61",
-   "company": "Analog Devices",
-   "role": "Embedded Software Engineer Intern",
-   "location": "Toronto, ON",
-   "term": "Summer 2027",
-   "category": "Embedded / Hardware / Robotics",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Embedded-Software-Engineer_R266615",
-   "notes": "Software dev role found on web internship lists Dec 15; account portal. Term not stated.",
-   "added": ""
-  },
-  {
    "id": "4145dc602f",
    "company": "Aptiv",
    "role": "Cloud Software Engineer Intern",
@@ -1529,7 +1513,7 @@
    "term": "Summer 2027",
    "category": "Software Engineering",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
@@ -3679,6 +3663,22 @@
    "pay": "",
    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1",
    "notes": "Found Dec 18 on web internship lists (Simplify).",
+   "added": ""
+  },
+  {
+   "id": "8f49b38e61",
+   "company": "Analog Devices",
+   "role": "Embedded Software Engineer Intern",
+   "location": "Toronto, ON",
+   "term": "Summer 2027",
+   "category": "Embedded / Hardware / Robotics",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-18",
+   "deadline": "",
+   "pay": "",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Embedded-Software-Engineer_R266615",
+   "notes": "Software dev role found on web internship lists Dec 15; account portal. Term not stated.",
    "added": ""
   },
   {

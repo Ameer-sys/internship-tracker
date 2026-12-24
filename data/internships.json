@@ -18,6 +18,22 @@
    "added": ""
   },
   {
+   "id": "f700578c8a",
+   "company": "Bruce Power",
+   "role": "Information Technology Development Student",
+   "location": "Tiverton, ON (in person)",
+   "term": "4, 8 or 12 months from May 2027 (applying 8)",
+   "category": "IT / Infrastructure / Security",
+   "fit": "Strong fit",
+   "status": "To apply",
+   "applied": "",
+   "deadline": "2027-01-01",
+   "pay": "",
+   "url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Information-Technology-Development-Student_10014329",
+   "notes": "Workday account needed. Materials batch-72.",
+   "added": ""
+  },
+  {
    "id": "0b05bfb47b",
    "company": "Acceldata",
    "role": "Software Engineering Co-op",
@@ -31,22 +47,6 @@
    "pay": "",
    "url": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4",
    "notes": "Kitchener on-site, 4 months, Summer 2027. Paid co-op lead; check whether there is a May start and eight-month option before applying.",
-   "added": ""
-  },
-  {
-   "id": "6286ce4d80",
-   "company": "Activision",
-   "role": "Gameplay Engineering Intern",
-   "location": "Vancouver, BC",
-   "term": "Summer 2027 • duration unverified",
-   "category": "Software Engineering",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://careers.activision.com/job/R027982/Activision-2027-Summer-Internshps-Game-Engineering-Vancouver",
-   "notes": "",
    "added": ""
   },
   {
@@ -393,12 +393,12 @@
    "term": "Summer 2027 • duration unverified",
    "category": "AI / ML / Data Science",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
    "url": "https://bci.wd10.myworkdayjobs.com/BCI_Careers/job/Victoria-BC/AI-and-Automation-Engineer-Co-op-Internship--Winter---Summer-2027-_JR101597-1",
-   "notes": "",
+   "notes": "Starts January 2027 (Winter + Summer), not May.",
    "added": ""
   },
   {
@@ -409,12 +409,12 @@
    "term": "Summer 2027 • duration unverified",
    "category": "Software Engineering",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
    "url": "https://bci.wd10.myworkdayjobs.com/BCI_Careers/job/Victoria-BC/Investment-Tech-Data---Analytics----Software-Engineer-Co-op-Internship--Winter-2027-or-Winter---Summer-2027-_JR101596",
-   "notes": "",
+   "notes": "Starts January 2027, not May.",
    "added": ""
   },
   {
@@ -1602,38 +1602,6 @@
    "added": ""
   },
   {
-   "id": "85f735d3ea",
-   "company": "Semtech",
-   "role": "Firmware Design Intern (Summer 2027)",
-   "location": "Ottawa, ON",
-   "term": "Summer 2027 • duration unverified",
-   "category": "Embedded / Hardware / Robotics",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Firmware-Design-Intern_REQ3617",
-   "notes": "",
-   "added": ""
-  },
-  {
-   "id": "6210328c6d",
-   "company": "Semtech",
-   "role": "Validation Engineering Intern (Summer 2027)",
-   "location": "Ottawa, ON",
-   "term": "Summer 2027 • duration unverified",
-   "category": "Embedded / Hardware / Robotics",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Validation-Engineering-Intern_REQ3618",
-   "notes": "",
-   "added": ""
-  },
-  {
    "id": "4af48dbfc6",
    "company": "Shopify",
    "role": "Applied Machine Learning Engineer Intern (Summer 2027)",
@@ -1938,22 +1906,6 @@
    "added": ""
   },
   {
-   "id": "0b675bc4e4",
-   "company": "TRC",
-   "role": "Software Engineering Intern",
-   "location": "Calgary, AB",
-   "term": "Summer 2027 • duration unverified",
-   "category": "Software Engineering",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://careers.trccompanies.com/jobs/26840",
-   "notes": "",
-   "added": ""
-  },
-  {
    "id": "5e115ee389",
    "company": "TTM Technologies",
    "role": "Operations Engineering Intern - Summer 2027",
@@ -2079,6 +2031,22 @@
    "pay": "",
    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004",
    "notes": "Dec 14: postings closed; Zynga early-careers board only lists Bengaluru roles.",
+   "added": ""
+  },
+  {
+   "id": "3c38cadee4",
+   "company": "Bruce Power",
+   "role": "Data Analytics Development Student Intern (Summer 2027)",
+   "location": "Ontario, Canada",
+   "term": "4, 8 or 12 months from May 2027 (applying 8)",
+   "category": "Data / Analytics",
+   "fit": "Possible fit",
+   "status": "To apply",
+   "applied": "",
+   "deadline": "2027-01-03",
+   "pay": "",
+   "url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343",
+   "notes": "In person, Tiverton. Workday account needed. Materials batch-72 P2.",
    "added": ""
   },
   {
@@ -2354,22 +2322,6 @@
    "added": ""
   },
   {
-   "id": "3c38cadee4",
-   "company": "Bruce Power",
-   "role": "Data Analytics Development Student Intern (Summer 2027)",
-   "location": "Ontario, Canada",
-   "term": "Summer 2027 • duration unverified",
-   "category": "Data / Analytics",
-   "fit": "Possible fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343",
-   "notes": "",
-   "added": ""
-  },
-  {
    "id": "6f99788789",
    "company": "Capital One",
    "role": "Intern, Data Analytics Engineering - Summer 2027",
@@ -2462,22 +2414,6 @@
    "deadline": "",
    "pay": "",
    "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-Technology-Leadership-Advancement-Program---Summer-2027_2623078-1",
-   "notes": "",
-   "added": ""
-  },
-  {
-   "id": "7dc50b6acd",
-   "company": "Electronic Arts",
-   "role": "Analytics Intern (Summer 2027)",
-   "location": "Vancouver, BC",
-   "term": "Summer 2027 • duration unverified",
-   "category": "Data / Analytics",
-   "fit": "Possible fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://jobs.ea.com/en_US/careers/JobDetail/Analytics-Intern/216232",
    "notes": "",
    "added": ""
   },
@@ -3023,22 +2959,6 @@
    "pay": "",
    "url": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361",
    "notes": "",
-   "added": ""
-  },
-  {
-   "id": "a240ddf14a",
-   "company": "Synopsys",
-   "role": "Computational Fluid Dynamics Testing Internship",
-   "location": "Waterloo, ON",
-   "term": "8 months from May 2027",
-   "category": "Software Engineering",
-   "fit": "Possible fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://careers.synopsys.com/en/job/waterloo/summer-2027-computational-fluid-dynamics-cfd-testing-internship/44408/103833808176",
-   "notes": "Employer Apply verified. Mechanical/aeronautical or related engineering and CFD fundamentals required; fit for CS not confirmed.",
    "added": ""
   },
   {
@@ -4562,6 +4482,22 @@
    "added": ""
   },
   {
+   "id": "6286ce4d80",
+   "company": "Activision",
+   "role": "Gameplay Engineering Intern",
+   "location": "Vancouver, BC",
+   "term": "Summer 2027 • duration unverified",
+   "category": "Software Engineering",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "",
+   "pay": "",
+   "url": "https://careers.activision.com/job/R027982/Activision-2027-Summer-Internshps-Game-Engineering-Vancouver",
+   "notes": "Filled (Dec 24).",
+   "added": ""
+  },
+  {
    "id": "8cc6b6d94c",
    "company": "AMD Canada Campus",
    "role": "Short Term 2027 Firmware Engineering Intern/Co-Op",
@@ -4607,6 +4543,22 @@
    "pay": "",
    "url": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
    "notes": "Software dev role found on web internship lists Dec 15; account portal. Posting removed (Dec 18 check).",
+   "added": ""
+  },
+  {
+   "id": "7dc50b6acd",
+   "company": "Electronic Arts",
+   "role": "Analytics Intern (Summer 2027)",
+   "location": "Vancouver, BC",
+   "term": "Summer 2027 • duration unverified",
+   "category": "Data / Analytics",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "",
+   "pay": "",
+   "url": "https://jobs.ea.com/en_US/careers/JobDetail/Analytics-Intern/216232",
+   "notes": "No longer accepting applications (Dec 24).",
    "added": ""
   },
   {
@@ -4671,6 +4623,70 @@
    "pay": "",
    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686-1",
    "notes": "Older posting; do not apply. Previously verified closing date Oct 5, 2026.",
+   "added": ""
+  },
+  {
+   "id": "85f735d3ea",
+   "company": "Semtech",
+   "role": "Firmware Design Intern (Summer 2027)",
+   "location": "Ottawa, ON",
+   "term": "Summer 2027 • duration unverified",
+   "category": "Embedded / Hardware / Robotics",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "",
+   "pay": "",
+   "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Firmware-Design-Intern_REQ3617",
+   "notes": "Posting removed (Dec 24).",
+   "added": ""
+  },
+  {
+   "id": "6210328c6d",
+   "company": "Semtech",
+   "role": "Validation Engineering Intern (Summer 2027)",
+   "location": "Ottawa, ON",
+   "term": "Summer 2027 • duration unverified",
+   "category": "Embedded / Hardware / Robotics",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "",
+   "pay": "",
+   "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Validation-Engineering-Intern_REQ3618",
+   "notes": "Posting removed (Dec 24).",
+   "added": ""
+  },
+  {
+   "id": "a240ddf14a",
+   "company": "Synopsys",
+   "role": "Computational Fluid Dynamics Testing Internship",
+   "location": "Waterloo, ON",
+   "term": "8 months from May 2027",
+   "category": "Software Engineering",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "",
+   "pay": "",
+   "url": "https://careers.synopsys.com/en/job/waterloo/summer-2027-computational-fluid-dynamics-cfd-testing-internship/44408/103833808176",
+   "notes": "Posting removed (Dec 24).",
+   "added": ""
+  },
+  {
+   "id": "0b675bc4e4",
+   "company": "TRC",
+   "role": "Software Engineering Intern",
+   "location": "Calgary, AB",
+   "term": "Summer 2027 • duration unverified",
+   "category": "Software Engineering",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "",
+   "pay": "",
+   "url": "https://careers.trccompanies.com/jobs/26840",
+   "notes": "TRC posting gone (redirects to WSP), Dec 24.",
    "added": ""
   }
  ]

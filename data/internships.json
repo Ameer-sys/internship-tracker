@@ -2050,22 +2050,6 @@
    "added": ""
   },
   {
-   "id": "5fb5b276c0",
-   "company": "Ontario Power Generation",
-   "role": "Summer 2027 Co-Op - Data Analytics & Supply Chain (Durham Region)",
-   "location": "Pickering / Oshawa / Bowmanville, ON (on site)",
-   "term": "4 or 8 months from May 2027 (applying 8)",
-   "category": "Data / Analytics",
-   "fit": "Possible fit",
-   "status": "To apply",
-   "applied": "",
-   "deadline": "2027-01-22",
-   "pay": "",
-   "url": "https://jobs.opg.com/job/Oshawa-Summer-2027-Co-Op-Data-Analytics-&-Supply-Chain-Durham-Region-ON-L1H-8W8/60521-en_GB/",
-   "notes": "Materials batch-73.",
-   "added": ""
-  },
-  {
    "id": "cbf11954ea",
    "company": "AMD Canada Campus",
    "role": "Short Term 2027 Data Analyst Intern/Co-Op",
@@ -3695,6 +3679,22 @@
    "pay": "",
    "url": "https://jobs.opg.com/job/Summer-2027-Co-Op-Computer-Science-&-IT-Durham-Region/60553-en_GB",
    "notes": "Other answers as in memory.",
+   "added": ""
+  },
+  {
+   "id": "5fb5b276c0",
+   "company": "Ontario Power Generation",
+   "role": "Summer 2027 Co-Op - Data Analytics & Supply Chain (Durham Region)",
+   "location": "Pickering / Oshawa / Bowmanville, ON (on site)",
+   "term": "4 or 8 months from May 2027 (applying 8)",
+   "category": "Data / Analytics",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-24",
+   "deadline": "2027-01-22",
+   "pay": "",
+   "url": "https://jobs.opg.com/job/Oshawa-Summer-2027-Co-Op-Data-Analytics-&-Supply-Chain-Durham-Region-ON-L1H-8W8/60521-en_GB/",
+   "notes": "Same answers as OPG 60553 (work terms 1, semesters 7, Power BI Beginner, Bowmanville No).",
    "added": ""
   },
   {

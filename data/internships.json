@@ -598,15 +598,15 @@
    "company": "Celestica",
    "role": "Student Intern, Engineering AI Development",
    "location": "Toronto, ON",
-   "term": "Summer 2027 • duration unverified",
+   "term": "16 months",
    "category": "AI / ML / Data Science",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
    "url": "https://www.linkedin.com/jobs/view/4494929842/",
-   "notes": "Found Dec 24 via LinkedIn search. Check term (needs 8 months from May 2027), eligibility (international student OK?) and employer apply link.",
+   "notes": "Skipped: 16-month term (only 4 or 8 months).",
    "added": ""
   },
   {
@@ -950,15 +950,15 @@
    "company": "Jonas Software",
    "role": "AI Software Engineering Intern",
    "location": "Markham, ON",
-   "term": "Summer 2027 • duration unverified",
+   "term": "Starts Jan 18, 2027",
    "category": "AI / ML / Data Science",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
    "url": "https://www.linkedin.com/jobs/view/4504898242/",
-   "notes": "Found Dec 24 via LinkedIn search. Check term (needs 8 months from May 2027), eligibility (international student OK?) and employer apply link.",
+   "notes": "Skipped: starts January 2027, not the May 2027 term.",
    "added": ""
   },
   {
@@ -1570,22 +1570,6 @@
    "added": ""
   },
   {
-   "id": "b32ad1cc73",
-   "company": "RBC Dominion Securities",
-   "role": "2027 Wealth Management, Summer Technology/Developer (4-16 months)",
-   "location": "Toronto, ON",
-   "term": "Summer 2027 • duration unverified",
-   "category": "Software Engineering",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://www.linkedin.com/jobs/view/4501931777/",
-   "notes": "Found Dec 24 via LinkedIn search. Check term (needs 8 months from May 2027), eligibility (international student OK?) and employer apply link.",
-   "added": ""
-  },
-  {
    "id": "6887964d43",
    "company": "Rivian and Volkswagen Group Technologies",
    "role": "Data Engineering Intern - AI & Analytics (May - December 2027)",
@@ -1954,19 +1938,19 @@
    "added": ""
   },
   {
-   "id": "b8a4d4e434",
+   "id": "7a4a7c1701",
    "company": "TD SYNNEX",
    "role": "AI Pioneer Internship Program - Summer 2027",
    "location": "Mississauga, ON",
-   "term": "Summer 2027 • duration unverified",
+   "term": "14 weeks, May 17 - Aug 27, 2027",
    "category": "AI / ML / Data Science",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "To apply",
    "applied": "",
    "deadline": "",
    "pay": "",
-   "url": "https://www.linkedin.com/jobs/view/4503567850/",
-   "notes": "Found Dec 24 via LinkedIn search. Check term (needs 8 months from May 2027), eligibility (international student OK?) and employer apply link.",
+   "url": "https://synnex.wd5.myworkdayjobs.com/en-US/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437",
+   "notes": "Batch-81 Y1 ready.",
    "added": ""
   },
   {
@@ -4479,6 +4463,22 @@
    "pay": "",
    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1",
    "notes": "Software dev role found on web internship lists Dec 15; account portal.",
+   "added": ""
+  },
+  {
+   "id": "b32ad1cc73",
+   "company": "RBC Dominion Securities",
+   "role": "2027 Wealth Management, Summer Technology/Developer (4-16 months)",
+   "location": "Toronto, ON",
+   "term": "8 months (May 2027)",
+   "category": "Software Engineering",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-17",
+   "deadline": "",
+   "pay": "",
+   "url": "https://www.linkedin.com/jobs/view/4501931777/",
+   "notes": "",
    "added": ""
   },
   {

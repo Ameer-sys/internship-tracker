@@ -98,22 +98,6 @@
    "added": ""
   },
   {
-   "id": "2cdd6f9b18",
-   "company": "Amazon",
-   "role": "Software Development Engineer Intern, ROBOTICS - 2027",
-   "location": "Toronto, ON",
-   "term": "Summer 2027 • duration unverified",
-   "category": "Embedded / Hardware / Robotics",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "",
-   "notes": "Found Dec 24 via LinkedIn search. Check term (needs 8 months from May 2027), eligibility (international student OK?) and employer apply link.",
-   "added": ""
-  },
-  {
    "id": "6b7966a8f5",
    "company": "AMD",
    "role": "Software Engineering Intern/ Co-Op",
@@ -729,7 +713,7 @@
    "term": "Summer 2027 • duration unverified",
    "category": "Software Engineering",
    "fit": "Strong fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
@@ -2697,7 +2681,7 @@
    "term": "Summer 2027 • duration unverified",
    "category": "Data / Analytics",
    "fit": "Possible fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
@@ -3919,6 +3903,22 @@
    "pay": "",
    "url": "https://jobs.opg.com/job/Oshawa-Summer-2027-Co-Op-Data-Analytics-&-Supply-Chain-Durham-Region-ON-L1H-8W8/60521-en_GB/",
    "notes": "Same answers as OPG 60553 (work terms 1, semesters 7, Power BI Beginner, Bowmanville No).",
+   "added": ""
+  },
+  {
+   "id": "2cdd6f9b18",
+   "company": "Amazon",
+   "role": "Software Development Engineer Intern, ROBOTICS - 2027",
+   "location": "Toronto, ON",
+   "term": "Summer 2027 • duration unverified",
+   "category": "Embedded / Hardware / Robotics",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-24",
+   "deadline": "",
+   "pay": "",
+   "url": "",
+   "notes": "Found Dec 24 via LinkedIn search. Check term (needs 8 months from May 2027), eligibility (international student OK?) and employer apply link. Dec 24: applied on Amazon A to Z (job 10535280, Toronto), 4 months (form allows 3-6), start May 4 2027; Under consideration.",
    "added": ""
   },
   {

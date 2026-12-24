@@ -674,22 +674,6 @@
    "added": ""
   },
   {
-   "id": "c52f757f32",
-   "company": "GE Aerospace",
-   "role": "Information Technology Intern (Summer 2027)",
-   "location": "Bromont, QC",
-   "term": "Summer 2027 • duration unverified",
-   "category": "IT / Infrastructure / Security",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1",
-   "notes": "",
-   "added": ""
-  },
-  {
    "id": "03fb6a306f",
    "company": "Georgian",
    "role": "AI/ML Engineer Intern (2027)",
@@ -1874,22 +1858,6 @@
    "added": ""
   },
   {
-   "id": "cb56417b26",
-   "company": "Trane Technologies",
-   "role": "2027 BrainBox AI Intern",
-   "location": "Montreal, Quebec, Montreal QC 111 Robert-Bouras",
-   "term": "Summer 2027 • duration unverified",
-   "category": "AI / ML / Data Science",
-   "fit": "Strong fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "2026-12-18",
-   "pay": "$22.5-$30/hr",
-   "url": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Montreal-Quebec/XMLNAME-2027-BrainBox-AI-Intern_JR-7608-1",
-   "notes": "Reported application deadline 2026-12-18; verify live cutoff.",
-   "added": ""
-  },
-  {
    "id": "5e115ee389",
    "company": "TTM Technologies",
    "role": "Operations Engineering Intern - Summer 2027",
@@ -2354,22 +2322,6 @@
    "added": ""
   },
   {
-   "id": "15fb477a45",
-   "company": "CIBC",
-   "role": "Associate Technology Leadership Advancement Program Intern (Summer 2027)",
-   "location": "Toronto, ON",
-   "term": "Summer 2027 • duration unverified",
-   "category": "Business / Product / Other",
-   "fit": "Possible fit",
-   "status": "To review",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-Technology-Leadership-Advancement-Program---Summer-2027_2623078-1",
-   "notes": "",
-   "added": ""
-  },
-  {
    "id": "07871dbb56",
    "company": "Encepta",
    "role": "Data Architecture Co-op",
@@ -2601,12 +2553,12 @@
    "term": "8–10 weeks, summer 2027",
    "category": "Business / Product / Other",
    "fit": "Possible fit",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
    "url": "https://www.revolut.com/careers/position/d3aa1ba8-5e1a-4802-bc4d-d1327cb49ab5/",
-   "notes": "Short placement; confirm location and school credit.",
+   "notes": "Short placement; confirm location and school credit. 8-10 weeks only (needs 8 months).",
    "added": ""
   },
   {
@@ -2873,7 +2825,7 @@
    "term": "8 months from May 2027",
    "category": "IT / Infrastructure / Security",
    "fit": "Weak fit / likely ineligible",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "2027-01-31",
    "pay": "",
@@ -2889,12 +2841,12 @@
    "term": "8–12 months from May 2027",
    "category": "Embedded / Hardware / Robotics",
    "fit": "Weak fit / likely ineligible",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "2027-01-31",
    "pay": "",
    "url": "https://jobs.lever.co/evr/361fab0a-5009-4b13-a274-f9941b2b5514",
-   "notes": "Computer Science eligible. Ability to operate site vehicles required; confirm before applying.",
+   "notes": "Computer Science eligible. Ability to operate site vehicles required; confirm before applying. Needs site vehicle operation.",
    "added": ""
   },
   {
@@ -3209,12 +3161,12 @@
    "term": "Summer 2027 • 8 months listed",
    "category": "AI / ML / Data Science",
    "fit": "Weak fit / likely ineligible",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
    "url": "https://jobs.ea.com/en_US/careers/JobDetail/AI-ML-Software-Engineer-Intern-Summer-2027-8-Months-Masters-QVS/216234",
-   "notes": "Master's students only.",
+   "notes": "Master's students only. Master's only.",
    "added": ""
   },
   {
@@ -3225,12 +3177,12 @@
    "term": "Summer 2027 • duration unverified",
    "category": "Software Engineering",
    "fit": "Weak fit / likely ineligible",
-   "status": "To review",
+   "status": "Skipped",
    "applied": "",
    "deadline": "",
    "pay": "",
    "url": "https://jobs.lever.co/evr/c8c717c4-3cf9-40cc-a700-d022b3925714",
-   "notes": "",
+   "notes": "Mining engineering, not CS.",
    "added": ""
   },
   {
@@ -4562,6 +4514,22 @@
    "added": ""
   },
   {
+   "id": "15fb477a45",
+   "company": "CIBC",
+   "role": "Associate Technology Leadership Advancement Program Intern (Summer 2027)",
+   "location": "Toronto, ON",
+   "term": "Summer 2027 • duration unverified",
+   "category": "Business / Product / Other",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "",
+   "pay": "",
+   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-Technology-Leadership-Advancement-Program---Summer-2027_2623078-1",
+   "notes": "Dec 24: posting gone.",
+   "added": ""
+  },
+  {
    "id": "6154a85993",
    "company": "DataRobot",
    "role": "Software Design Engineer Intern",
@@ -4606,7 +4574,23 @@
    "deadline": "",
    "pay": "",
    "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Co-op/216230",
-   "notes": "Burnaby onsite Tue-Thu. Dec 14: EA page says no longer accepting applications.",
+   "notes": "Burnaby onsite Tue-Thu. Dec 14: EA page says no longer accepting applications. EA no longer accepting.",
+   "added": ""
+  },
+  {
+   "id": "c52f757f32",
+   "company": "GE Aerospace",
+   "role": "Information Technology Intern (Summer 2027)",
+   "location": "Bromont, QC",
+   "term": "Summer 2027 • duration unverified",
+   "category": "IT / Infrastructure / Security",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "",
+   "pay": "",
+   "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1",
+   "notes": "Dec 24: posting gone.",
    "added": ""
   },
   {
@@ -4638,7 +4622,7 @@
    "deadline": "",
    "pay": "",
    "url": "https://www.google.com/about/careers/applications/jobs/results/76982475250639558-software-developer-intern-bs-summer-2027",
-   "notes": "Dec 14: Google careers says 'Job not found' (taken down).",
+   "notes": "Dec 14: Google careers says 'Job not found' (taken down). Google page gone.",
    "added": ""
   },
   {
@@ -4831,6 +4815,22 @@
    "pay": "",
    "url": "https://careers.synopsys.com/en/job/waterloo/summer-2027-computational-fluid-dynamics-cfd-testing-internship/44408/103833808176",
    "notes": "Posting removed (Dec 24).",
+   "added": ""
+  },
+  {
+   "id": "cb56417b26",
+   "company": "Trane Technologies",
+   "role": "2027 BrainBox AI Intern",
+   "location": "Montreal, Quebec, Montreal QC 111 Robert-Bouras",
+   "term": "Summer 2027 • duration unverified",
+   "category": "AI / ML / Data Science",
+   "fit": "Closed",
+   "status": "Closed",
+   "applied": "",
+   "deadline": "2026-12-18",
+   "pay": "$22.5-$30/hr",
+   "url": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Montreal-Quebec/XMLNAME-2027-BrainBox-AI-Intern_JR-7608-1",
+   "notes": "Reported application deadline 2026-12-18; verify live cutoff. Deadline Dec 18 passed.",
    "added": ""
   },
   {

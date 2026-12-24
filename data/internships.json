@@ -3026,22 +3026,6 @@
    "added": ""
   },
   {
-   "id": "003fc1158a",
-   "company": "Sun Life",
-   "role": "Student, Data Analyst (Summer-Fall 2027)",
-   "location": "Waterloo, ON",
-   "term": "May-Dec 2027 (8 months)",
-   "category": "Data / Analytics",
-   "fit": "Possible fit",
-   "status": "Ready to submit",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
-   "notes": "Found Dec 24. Requires Reliability Status clearance. Materials batch-71 N2.",
-   "added": ""
-  },
-  {
    "id": "a240ddf14a",
    "company": "Synopsys",
    "role": "Computational Fluid Dynamics Testing Internship",
@@ -4399,6 +4383,22 @@
    "pay": "",
    "url": "https://stripe.com/careers/listing/data-analyst-intern/8194287",
    "notes": "Found on Stripe's board (not on the radar list). CA$98,800/yr.",
+   "added": ""
+  },
+  {
+   "id": "003fc1158a",
+   "company": "Sun Life",
+   "role": "Student, Data Analyst (Summer-Fall 2027)",
+   "location": "Waterloo, ON",
+   "term": "May-Dec 2027 (8 months)",
+   "category": "Data / Analytics",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-24",
+   "deadline": "",
+   "pay": "",
+   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
+   "notes": "Found Dec 24. Requires Reliability Status clearance. Materials batch-71 N2.",
    "added": ""
   },
   {

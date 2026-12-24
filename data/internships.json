@@ -3074,22 +3074,6 @@
    "added": ""
   },
   {
-   "id": "f9a1c8f8e4",
-   "company": "Royal Bank of Canada",
-   "role": "Reference Data Analyst Intern - CDO",
-   "location": "Bedford, NS",
-   "term": "Summer 2027",
-   "category": "Data / Analytics",
-   "fit": "Possible fit",
-   "status": "Skipped",
-   "applied": "",
-   "deadline": "",
-   "pay": "",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994-1",
-   "notes": "Found Dec 18 on web internship lists (Simplify).",
-   "added": ""
-  },
-  {
    "id": "9945c6d98e",
    "company": "Scotiabank",
    "role": "Canadian Banking – Technology & Analysis Co-op Intern",
@@ -4578,6 +4562,38 @@
    "added": ""
   },
   {
+   "id": "c02bc29ad3",
+   "company": "Royal Bank of Canada",
+   "role": "2027 Summer - CDO, Data Analyst Intern (4 Months)",
+   "location": "Halifax, Nova Scotia, Canada",
+   "term": "Summer 2027 • 4 months",
+   "category": "Data / Analytics",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-24",
+   "deadline": "",
+   "pay": "",
+   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Data-Analyst-Intern--4-Months-_R-0000194806",
+   "notes": "",
+   "added": ""
+  },
+  {
+   "id": "bba8107188",
+   "company": "Royal Bank of Canada",
+   "role": "2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months, Halifax",
+   "location": "Halifax/Bedford, Nova Scotia, Canada",
+   "term": "Summer 2027 • 4 months",
+   "category": "Software Engineering",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-24",
+   "deadline": "",
+   "pay": "",
+   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037",
+   "notes": "",
+   "added": ""
+  },
+  {
    "id": "caaf65061f",
    "company": "Royal Bank of Canada",
    "role": "2027 Summer Student Opportunities RBC Borealis - Machine Learning Software Engineer, 4-8 Months",
@@ -4671,6 +4687,22 @@
    "pay": "",
    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819",
    "notes": "RBC Candidate Home shows Application Received (Dec 15).",
+   "added": ""
+  },
+  {
+   "id": "f9a1c8f8e4",
+   "company": "Royal Bank of Canada",
+   "role": "Reference Data Analyst Intern - CDO",
+   "location": "Bedford, NS",
+   "term": "Summer 2027",
+   "category": "Data / Analytics",
+   "fit": "Strong fit",
+   "status": "Applied",
+   "applied": "2026-12-24",
+   "deadline": "",
+   "pay": "",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994-1",
+   "notes": "Found Dec 18 on web internship lists (Simplify).",
    "added": ""
   },
   {
